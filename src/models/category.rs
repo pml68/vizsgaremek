@@ -1,9 +1,9 @@
 use serde::{Deserialize, Serialize};
-use uuid::fmt::Hyphenated;
+use uuid::Uuid;
 
 #[derive(Debug, Clone, Deserialize, Serialize)]
 pub struct CategoryModel {
-    id: Hyphenated,
-    user_id: Option<Hyphenated>,
+    id: Uuid,
+    user_id: Option<Uuid>,
     name: String,
 }

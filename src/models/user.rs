@@ -1,9 +1,9 @@
 use serde::{Deserialize, Serialize};
-use uuid::fmt::Hyphenated;
+use uuid::Uuid;
 
 #[derive(Debug, Clone, Deserialize, Serialize)]
 pub struct UserModel {
-    id: Hyphenated,
+    id: Uuid,
     disabled: bool,
     username: String,
     email_address: String,
