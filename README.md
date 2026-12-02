@@ -1,6 +1,6 @@
 # vizsgaremek
 
-Frontend design-ok: <https://canva.link/flgk0qsch5cmc6r>
+Frontend design-ok: https://www.figma.com/site/YV0SzzoDZK7vqKxOWbUaPp/Mirai-Ledger?node-id=0-1&t=oyFPRmvxe7thmEFz-1
 
 Mirai Ledger egy személyes pénzügy-kezelő webalkalmazás
 
